@@ -19,3 +19,8 @@ def FunAnd():
             w1 += tasa * error * salida * (1 - salida) * x1
             w2 += tasa * error * salida * (1 - salida) * x2
             b += tasa * error * salida * (1 - salida)
+        for (x1, x2), salida_esperada in datos:
+            z = w1 * x1 + w2 * x2 + b
+            salida = sigmoid(z)
+            print(f"Entrada: ({x1}, {x2}), Salida esperada: {salida_esperada}, Salida obtenida: {salida:.4f}")
+
