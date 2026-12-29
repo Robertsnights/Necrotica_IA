@@ -1,0 +1,9 @@
+Organizar de 0 todo el codigo
+
+hacer una sola ruta de acceso a todo
+
+modificar las pantallas
+
+agregar una terminal separada a la de VSC
+
+Mantener un orden claro de carpetas y raices
