@@ -28,4 +28,12 @@ def opciones(Recurso):
             Dices.Seleccion()
         case "3":
             None
-            
+
+def submenu(ValorBase):
+    match ValorBase:
+        case "1":
+            None
+        case "2": 
+            None
+        case "3":
+            None
